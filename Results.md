@@ -4,6 +4,7 @@ Plugin/Theme | PHP 5.3 | PHP 5.4 | PHP 5.5 | PHP 7.0 | Comments
 -------------|---------|---------|---------|---------|----------
 Jetpack      | ✅      |     ✅  |    ✅   |   ✅     | [More details](https://github.com/wpengine/phpcompat/wiki/Results#jetpack)
 Wordfence Security       | ✅      |     ✅  |    ✅   |   ✅     | [More details](https://github.com/wpengine/phpcompat/wiki/Results#wordfence-security)
+WooCommerce       | ✅      |     ✅  |    ✅   |   ✅     | [More details](https://github.com/wpengine/phpcompat/wiki/Results#woocommerce)
 
 # Details
 
@@ -48,3 +49,18 @@ FOUND 1 ERROR AFFECTING 1 LINE
 ```
 
 These are both false positives, the first issue is being worked on [here](https://github.com/wimg/PHPCompatibility/issues/115), and the second [here](https://github.com/wimg/PHPCompatibility/issues/119).
+
+## WooCommerce
+
+If you scan WooCommerce you might see a report that looks like this: 
+
+```
+FILE: /woocommerce/includes/wc-core-functions.php
+-------------------------------------------------------------------------------------------------
+FOUND 1 ERROR AFFECTING 1 LINE
+-------------------------------------------------------------------------------------------------
+ 1341 | ERROR | INI directive 'safe_mode' is deprecated from PHP 5.3 and forbidden from PHP 5.4.
+-------------------------------------------------------------------------------------------------
+```
+
+This is a false positive caused by [this](https://github.com/wimg/PHPCompatibility/issues/119).
