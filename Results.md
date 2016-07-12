@@ -5,6 +5,7 @@ Plugin/Theme | PHP 5.3 | PHP 5.4 | PHP 5.5 | PHP 7.0 | Comments
 Jetpack      | ✅      |     ✅  |    ✅   |   ✅     | [More details](https://github.com/wpengine/phpcompat/wiki/Results#jetpack)
 Wordfence Security       | ✅      |     ✅  |    ✅   |   ✅     | [More details](https://github.com/wpengine/phpcompat/wiki/Results#wordfence-security)
 WooCommerce       | ✅      |     ✅  |    ✅   |   ✅     | [More details](https://github.com/wpengine/phpcompat/wiki/Results#woocommerce)
+WP Migrate DB       | ✅      |     ✅  |    ✅   |   ✅     | [More details](https://github.com/wpengine/phpcompat/wiki/Results/#wp-migrate-db)
 
 # Details
 
@@ -64,3 +65,18 @@ FOUND 1 ERROR AFFECTING 1 LINE
 ```
 
 This is a false positive caused by [this](https://github.com/wimg/PHPCompatibility/issues/119).
+
+## WP Migrate DB
+
+With WP Migrate DB you might get the following results: 
+
+```
+/wp-migrate-db/class/wpmdb.php
+-------------------------------------------------------------------------------------------------------------------------------------------
+FOUND 1 ERROR AFFECTING 1 LINE
+-------------------------------------------------------------------------------------------------------------------------------------------
+ 389 | ERROR | Extension 'mysql_' is deprecated since PHP 5.5 and deprecated since PHP 5.6 and removed since PHP 7.0 - use mysqli instead.
+-------------------------------------------------------------------------------------------------------------------------------------------
+```
+
+This is backwards compatible code that first checks to see if the mysql_ extension is available. 
