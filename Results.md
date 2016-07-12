@@ -71,7 +71,7 @@ This is a false positive caused by [this](https://github.com/wimg/PHPCompatibili
 With WP Migrate DB you might get the following results: 
 
 ```
-/wp-migrate-db/class/wpmdb.php
+FILE: /wp-migrate-db/class/wpmdb.php
 -------------------------------------------------------------------------------------------------------------------------------------------
 FOUND 1 ERROR AFFECTING 1 LINE
 -------------------------------------------------------------------------------------------------------------------------------------------
