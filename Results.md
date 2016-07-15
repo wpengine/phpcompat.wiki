@@ -6,6 +6,7 @@ Jetpack      | ✅      |     ✅  |    ✅   |   ✅     | [More details](https
 Wordfence Security       | ✅      |     ✅  |    ✅   |   ✅     | [More details](https://github.com/wpengine/phpcompat/wiki/Results#wordfence-security)
 WooCommerce       | ✅      |     ✅  |    ✅   |   ✅     | [More details](https://github.com/wpengine/phpcompat/wiki/Results#woocommerce)
 WP Migrate DB       | ✅      |     ✅  |    ✅   |   ✅     | [More details](https://github.com/wpengine/phpcompat/wiki/Results/#wp-migrate-db)
+Easy Digital Downloads       | ✅      |     ✅  |    ✅   |   ✅     | [More details](https://github.com/wpengine/phpcompat/wiki/Results/#easy-digital-downloads)
 
 # Details
 
@@ -80,3 +81,21 @@ FOUND 1 ERROR AFFECTING 1 LINE
 ```
 
 This is backwards compatible code that first checks to see if the mysql_ extension is available. 
+
+## Easy Digital Downloads
+
+Example results: 
+
+```
+FILE: /easy-digital-downloads/includes/process-download.php
+-----------------------------------------------------------------------------------------------------------
+FOUND 1 ERROR AND 1 WARNING AFFECTING 2 LINES
+-----------------------------------------------------------------------------------------------------------
+ 127 | ERROR   | INI directive 'safe_mode' is deprecated from PHP 5.3 and forbidden from PHP 5.4.
+ 131 | WARNING | The use of function set_magic_quotes_runtime is discouraged from PHP version 5.3
+-----------------------------------------------------------------------------------------------------------
+
+```
+
+This is a false positive caused by [this](https://github.com/wimg/PHPCompatibility/issues/119). The team behind Easy Digital Downloads has [confirmed PHP 7 support](http://docs.easydigitaldownloads.com/article/1118-php-7). 
+
