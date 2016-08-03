@@ -3,4 +3,4 @@
 * For Users
     * [Results](Results)
 * For Developers
-    * [Building/Testing](Building/Testing)
+    * [Building and Testing](Building and Testing)
