@@ -61,7 +61,7 @@ QUnit:
 You can open `tests/qunit/index.html` in any browser, or use the headless runner: 
 
 ````
-node-qunit-phantomjs tests/qunit/index.html --verbose
+npm run test:qunit
 ```
 WordPress Code Standards: 
 
