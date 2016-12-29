@@ -11,6 +11,7 @@ Then create a zip of the plugin! There are a number of files in the repository t
     wpengine-phpcompat.php
     vendor/
     src/
+    uninstall.php
 
 When you make changes to the readme.txt you should rebuild the readme.md for GitHub. You can do this using a Grunt command. First install the dependencies:
 
@@ -30,6 +31,13 @@ grunt readme
 ```
 
 # Testing
+
+First make sure you have all of the dependencies installed: 
+
+```
+composer install
+npm install
+```
 
 To run the whole test suite you need to have MySQL running for WordPress. With MySQL running you can run this command to set up the environment: 
 
