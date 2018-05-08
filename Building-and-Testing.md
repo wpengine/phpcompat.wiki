@@ -68,7 +68,7 @@ QUnit:
 
 You can open `tests/qunit/index.html` in any browser, or use the headless runner: 
 
-````
+```
 npm run test:qunit
 ```
 WordPress Code Standards: 
