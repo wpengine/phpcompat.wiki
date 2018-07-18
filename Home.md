@@ -3,5 +3,5 @@
 * For Users
     * [Results](Results)
 * For Developers
-    * [Building and Testing](Building_and_Testing)
+    * [Building and Testing](Building-and-Testing)
     * [Updating the PHPCompatibility package](Updating-the-PHPCompatibility-package)
