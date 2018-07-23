@@ -71,5 +71,21 @@ Then run the command:
 npm run readme
 ```
 
+## Steps for releasing a new plugin version: 
+
+1. Update changelog in readme.txt.
+1. Update upgrade notice in readme.txt.
+1. Bump plugin version in readme.txt.
+1. Bump plugin version in wpengine-phpcompat.php.
+1. Rebuild readme.md using `npm run readme`.
+1. Add new files to the SVN repo by running `svn add ./ --force` in build/trunk
+1. Commit the new files: `svn ci -m 'v1.4.6'`, replace 1.4.6 with the new version number. 
+1. Tag the new release by running the following commands in the build subdirectory: 
+
+```
+svn cp trunk tags/1.4.6
+svn ci -m "tagging version 1.4.6"
+```
+
 
  
