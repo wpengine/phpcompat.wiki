@@ -1,24 +1,3 @@
-# Building 
-
-For building there is an included script, build.sh. Run this and you'll end up with a zip in the root called `phpcompat.zip`.
-
-```
-./build.sh
-```
-
-You'll also have a copy of the WordPress.org SVN repo in the build subdirectory with the latest changes copied over. 
-
-When you make changes to the readme.txt you should rebuild the readme.md for GitHub. You can do this using a Grunt command. First install the dependencies:
-
-```
-npm install
-```  
-
-Then run the command: 
-```
-npm run readme
-```
-
 # Testing
 
 First you'll need to start the Docker container: 
@@ -71,6 +50,26 @@ PHP Lint:
 grunt phplint
 ```
 
+# Building 
+
+For building there is an included script, build.sh. Run this and you'll end up with a zip in the root called `phpcompat.zip`.
+
+```
+./build.sh
+```
+
+You'll also have a copy of the WordPress.org SVN repo in the build subdirectory with the latest changes copied over. 
+
+When you make changes to the readme.txt you should rebuild the readme.md for GitHub. You can do this using a Grunt command. First install the dependencies:
+
+```
+npm install
+```  
+
+Then run the command: 
+```
+npm run readme
+```
 
 
  
