@@ -1,17 +1,12 @@
 # Building 
 
-For building there isn't much you need to do. Just install the dependencies: 
+For building there is an included script, build.sh. Run this and you'll end up with a zip in the root called `phpcompat.zip`.
 
 ```
-composer install --no-dev
+./build.sh
 ```
 
-Then create a zip of the plugin! There are a number of files in the repository that don't need to be in the zip. The required files/directories are: 
-
-    wpengine-phpcompat.php
-    vendor/
-    src/
-    uninstall.php
+You'll also have a copy of the WordPress.org SVN repo in the build subdirectory with the latest changes copied over. 
 
 When you make changes to the readme.txt you should rebuild the readme.md for GitHub. You can do this using a Grunt command. First install the dependencies:
 
@@ -24,28 +19,21 @@ Then run the command:
 npm run readme
 ```
 
-or: 
-
-```
-grunt readme
-```
-
 # Testing
 
-First make sure you have all of the dependencies installed: 
+First you'll need to start the Docker container: 
 
 ```
+make start
+```
+
+Then inside the container install the dependencies: 
+
+```
+make shell
 composer install
 npm install
 ```
-
-To run the whole test suite you need to have MySQL running for WordPress. With MySQL running you can run this command to set up the environment: 
-
-```
-bash tests/bin/install-wp-tests.sh <database_name> <mysql_user> <mysql_password> <mysql_host> <wordpress_version>
-``` 
-
-This will download WordPress and create a database to be used while running tests. You can learn more about this [here](http://wp-cli.org/docs/plugin-unit-tests/).
 
 Once the environment is set up you can run the tests: 
 
