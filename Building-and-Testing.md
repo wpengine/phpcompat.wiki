@@ -50,6 +50,8 @@ PHP Lint:
 grunt phplint
 ```
 
+You can also open WordPress and test the plugin manually by going to: http://localhost:8081
+
 # Building 
 
 For building there is an included script, build.sh. Run this and you'll end up with a zip in the root called `phpcompat.zip`.
