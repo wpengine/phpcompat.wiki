@@ -7,6 +7,8 @@ To get started you will need the following:
 Ensure you have ran `circleci setup` and Docker is running.
 
 ### Running builds
+**Use CircleCI local testing sparingly. After a few runs, you _could_ hit the rate limit cap on Github and experience SVN issues as well.**
+
 To run a build, use the `circleci local execute` command.
 ```
 circleci local execute --job job_test_javascript
